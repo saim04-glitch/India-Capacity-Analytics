@@ -119,6 +119,14 @@ def me():
         return jsonify(authenticated=False)
     return jsonify(authenticated=True, name=session.get('user_name'))
 
+@app.get('/api/session')
+def session_status():
+    if session.get('is_admin'):
+        return jsonify(authenticated=True, role='admin', name='Administrator')
+    if session.get('user_id'):
+        return jsonify(authenticated=True, role='user', name=session.get('user_name'))
+    return jsonify(authenticated=False, role='guest')
+
 @app.post('/api/admin/login')
 def admin_login():
     data = request.get_json(silent=True) or {}
