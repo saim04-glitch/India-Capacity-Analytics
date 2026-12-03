@@ -1,0 +1,30 @@
+[
+  {
+    "challenge": "Variable output",
+    "why_it_matters": "Solar and wind output vary with weather and time",
+    "analytical_indicator": "Hourly forecast error and ramp rate",
+    "possible_mitigation": "Forecasting reserves and flexible generation",
+    "source_basis": "CEA Renewable Policy & Technology Division responsibilities"
+  },
+  {
+    "challenge": "Transmission evacuation",
+    "why_it_matters": "Generation sites may be distant from demand centres",
+    "analytical_indicator": "Transmission capacity and congestion hours",
+    "possible_mitigation": "Transmission planning and green energy corridors",
+    "source_basis": "CEA Transmission Planning division and transmission plans"
+  },
+  {
+    "challenge": "Balancing and storage",
+    "why_it_matters": "Variable renewable output increases balancing needs",
+    "analytical_indicator": "Storage MW/MWh and ramping requirement",
+    "possible_mitigation": "BESS and pumped storage",
+    "source_basis": "CEA Energy Storage & System division"
+  },
+  {
+    "challenge": "Curtailment",
+    "why_it_matters": "Grid constraints or oversupply can limit renewable dispatch",
+    "analytical_indicator": "Curtailed MWh and curtailment percentage",
+    "possible_mitigation": "Network upgrades and better scheduling",
+    "source_basis": "CEA grid integration and planning material"
+  }
+]

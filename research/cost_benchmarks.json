@@ -1,0 +1,9 @@
+[
+  {
+    "technology": "Solar PV",
+    "financial_year": "2024-25",
+    "capital_cost_rs_lakh_per_mw": "308.03",
+    "source": "CERC Petition 05/SM/2024 order",
+    "notes": "Normative benchmark capital cost; not a universal EPC quote or a full historical cost curve"
+  }
+]

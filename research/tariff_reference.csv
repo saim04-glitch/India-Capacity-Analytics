@@ -1,0 +1,5 @@
+technology,tariff_band_min_rs_kwh,tariff_band_max_rs_kwh,reference_year,interpretation,source
+Onshore wind and solar,0,4,2022,CERC REC regulation tariff band upper bound; not a current market bid price or annual time series,CERC REC Regulations 2022
+Hydro,4,6,2022,CERC REC regulation indicative tariff band,CERC REC Regulations 2022
+MSW and non-fossil cogeneration,6,8,2022,CERC REC regulation indicative tariff band,CERC REC Regulations 2022
+Biomass and biofuel,8,10,2022,CERC REC regulation indicative tariff band,CERC REC Regulations 2022

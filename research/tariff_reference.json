@@ -1,0 +1,34 @@
+[
+  {
+    "technology": "Onshore wind and solar",
+    "tariff_band_min_rs_kwh": "0",
+    "tariff_band_max_rs_kwh": "4",
+    "reference_year": "2022",
+    "interpretation": "CERC REC regulation tariff band upper bound; not a current market bid price or annual time series",
+    "source": "CERC REC Regulations 2022"
+  },
+  {
+    "technology": "Hydro",
+    "tariff_band_min_rs_kwh": "4",
+    "tariff_band_max_rs_kwh": "6",
+    "reference_year": "2022",
+    "interpretation": "CERC REC regulation indicative tariff band",
+    "source": "CERC REC Regulations 2022"
+  },
+  {
+    "technology": "MSW and non-fossil cogeneration",
+    "tariff_band_min_rs_kwh": "6",
+    "tariff_band_max_rs_kwh": "8",
+    "reference_year": "2022",
+    "interpretation": "CERC REC regulation indicative tariff band",
+    "source": "CERC REC Regulations 2022"
+  },
+  {
+    "technology": "Biomass and biofuel",
+    "tariff_band_min_rs_kwh": "8",
+    "tariff_band_max_rs_kwh": "10",
+    "reference_year": "2022",
+    "interpretation": "CERC REC regulation indicative tariff band",
+    "source": "CERC REC Regulations 2022"
+  }
+]

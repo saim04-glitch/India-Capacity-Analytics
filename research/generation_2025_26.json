@@ -1,0 +1,110 @@
+[
+  {
+    "month": "Apr-2025",
+    "thermal_mu": "119070.49",
+    "nuclear_mu": "4951.45",
+    "large_hydro_mu": "9618.15",
+    "res_mu": "23846.08",
+    "total_generation_mu": "157486.17",
+    "source": "MNRE Monthly Report 2025-26 Table 5.3; CEA source"
+  },
+  {
+    "month": "May-2025",
+    "thermal_mu": "114095.95",
+    "nuclear_mu": "5137.08",
+    "large_hydro_mu": "13264.60",
+    "res_mu": "26604.70",
+    "total_generation_mu": "159102.33",
+    "source": "MNRE Monthly Report 2025-26 Table 5.3; CEA source"
+  },
+  {
+    "month": "Jun-2025",
+    "thermal_mu": "108811.65",
+    "nuclear_mu": "4498.01",
+    "large_hydro_mu": "16775.50",
+    "res_mu": "29660.94",
+    "total_generation_mu": "159746.10",
+    "source": "MNRE Monthly Report 2025-26 Table 5.3; CEA source"
+  },
+  {
+    "month": "Jul-2025",
+    "thermal_mu": "106393.46",
+    "nuclear_mu": "4536.36",
+    "large_hydro_mu": "21673.90",
+    "res_mu": "32827.76",
+    "total_generation_mu": "165431.48",
+    "source": "MNRE Monthly Report 2025-26 Table 5.3; CEA source"
+  },
+  {
+    "month": "Aug-2025",
+    "thermal_mu": "104541.85",
+    "nuclear_mu": "4105.67",
+    "large_hydro_mu": "23515.94",
+    "res_mu": "27859.13",
+    "total_generation_mu": "160022.59",
+    "source": "MNRE Monthly Report 2025-26 Table 5.3; CEA source"
+  },
+  {
+    "month": "Sep-2025",
+    "thermal_mu": "102013.32",
+    "nuclear_mu": "4045.28",
+    "large_hydro_mu": "22317.41",
+    "res_mu": "26064.43",
+    "total_generation_mu": "154440.44",
+    "source": "MNRE Monthly Report 2025-26 Table 5.3; CEA source"
+  },
+  {
+    "month": "Oct-2025",
+    "thermal_mu": "97656.54",
+    "nuclear_mu": "4808.57",
+    "large_hydro_mu": "16437.39",
+    "res_mu": "21488.49",
+    "total_generation_mu": "140390.99",
+    "source": "MNRE Monthly Report 2025-26 Table 5.3; CEA source"
+  },
+  {
+    "month": "Nov-2025",
+    "thermal_mu": "97855.25",
+    "nuclear_mu": "3860.28",
+    "large_hydro_mu": "9816.95",
+    "res_mu": "20600.00",
+    "total_generation_mu": "132132.48",
+    "source": "MNRE Monthly Report 2025-26 Table 5.3; CEA source"
+  },
+  {
+    "month": "Dec-2025",
+    "thermal_mu": "113387.32",
+    "nuclear_mu": "4221.94",
+    "large_hydro_mu": "8767.19",
+    "res_mu": "23331.39",
+    "total_generation_mu": "149707.84",
+    "source": "MNRE Monthly Report 2025-26 Table 5.3; CEA source"
+  },
+  {
+    "month": "Jan-2026",
+    "thermal_mu": "116085.67",
+    "nuclear_mu": "5029.03",
+    "large_hydro_mu": "7852.09",
+    "res_mu": "26043.13",
+    "total_generation_mu": "155009.92",
+    "source": "MNRE Monthly Report 2025-26 Table 5.3; CEA source"
+  },
+  {
+    "month": "Feb-2026",
+    "thermal_mu": "107142.88",
+    "nuclear_mu": "4888.71",
+    "large_hydro_mu": "7663.40",
+    "res_mu": "25295.17",
+    "total_generation_mu": "144990.16",
+    "source": "MNRE Monthly Report 2025-26 Table 5.3; CEA source"
+  },
+  {
+    "month": "Mar-2026",
+    "thermal_mu": "120076.12",
+    "nuclear_mu": "5108.14",
+    "large_hydro_mu": "9501.26",
+    "res_mu": "26964.06",
+    "total_generation_mu": "161649.58",
+    "source": "MNRE Monthly Report 2025-26 Table 5.3; CEA source"
+  }
+]

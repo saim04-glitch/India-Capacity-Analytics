@@ -1,0 +1,23 @@
+[
+  {
+    "scenario": "Conservative",
+    "capex_reduction_pct": "0",
+    "capital_subsidy_pct": "0",
+    "annual_om_pct": "1.5",
+    "description": "Reference case with no additional modeled policy support"
+  },
+  {
+    "scenario": "Moderate support",
+    "capex_reduction_pct": "10",
+    "capital_subsidy_pct": "5",
+    "annual_om_pct": "1.5",
+    "description": "Illustrative assumed cost reduction and subsidy; not a government forecast"
+  },
+  {
+    "scenario": "High support",
+    "capex_reduction_pct": "20",
+    "capital_subsidy_pct": "10",
+    "annual_om_pct": "1.5",
+    "description": "Illustrative stronger support case; not a government forecast"
+  }
+]

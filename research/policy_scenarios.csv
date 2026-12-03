@@ -1,0 +1,4 @@
+scenario,capex_reduction_pct,capital_subsidy_pct,annual_om_pct,description
+Conservative,0,0,1.5,Reference case with no additional modeled policy support
+Moderate support,10,5,1.5,Illustrative assumed cost reduction and subsidy; not a government forecast
+High support,20,10,1.5,Illustrative stronger support case; not a government forecast
