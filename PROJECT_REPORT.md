@@ -52,3 +52,6 @@ See `git log --oneline --decorate`. Commits represent actual project milestones 
 
 ## 9. Limitations and next data requirements
 A full theme-level evaluation still needs consistent multi-year generation, actual tariff/auction/PPA time series, multi-year cost benchmarks, project-level financial cash flows, state-wise policy uptake, grid congestion/curtailment and storage deployment/operation data. The current project fulfils the available-data analysis and provides an honest research framework for these gaps; it does not fabricate missing observations.
+
+## User registration and database module
+A Flask backend and SQLite database were added for account registration and sign-in. The registration form stores full name, email, optional phone and optional institution; passwords are hashed before storage. The authenticated administrator page lists registered account details and offers CSV export. Password hashes are never returned by the admin listing endpoint. The local SQLite file is created at `database/gridinsight.db` on first server startup. The local demo administrator credentials are documented in README and must be changed before any deployment. This module is a local educational prototype, not a production identity service.

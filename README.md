@@ -41,3 +41,36 @@ EDA, time-series aggregation/trend analysis, linear regression (descriptive tren
 
 ## Sources
 See `research/source_register.md` for official source references and scope notes.
+
+## User registration, sign-in and database (new)
+The project now includes a local Flask + SQLite account system.
+
+### Start the full application (use this instead of `py -m http.server`)
+Open the project folder in VS Code Terminal and run:
+
+```powershell
+py -m pip install -r requirements.txt
+py server.py
+```
+
+Keep the terminal running, then open `http://127.0.0.1:8000`.
+
+- Register / sign in: `http://127.0.0.1:8000/auth`
+- Administrator login: `http://127.0.0.1:8000/admin/login`
+- User database: after administrator login, the `/admin` page shows registered users and supports CSV export.
+- SQLite database file: `database/gridinsight.db` (created automatically the first time the backend starts).
+
+### Local demo administrator credentials
+- Email: `admin@gridinsight.local`
+- Password: `GridAdmin@2026`
+
+Change these before sharing/deploying the project. In PowerShell, set custom values before starting the server:
+
+```powershell
+$env:GRIDINSIGHT_ADMIN_EMAIL="your-admin-email@example.com"
+$env:GRIDINSIGHT_ADMIN_PASSWORD="use-a-strong-unique-password"
+$env:GRIDINSIGHT_SECRET="use-a-long-random-secret"
+py server.py
+```
+
+The administrator account is initialized/updated from these environment variables at server startup. Do not commit real credentials or share the SQLite database publicly. Passwords are stored as Werkzeug password hashes, not plaintext. The admin API excludes password hashes. This is an educational local prototype; production deployment needs HTTPS, stronger secret management, CSRF protection, rate limiting, backups and a formal privacy notice. Collect only user information you actually need.
