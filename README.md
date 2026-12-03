@@ -74,3 +74,23 @@ py server.py
 ```
 
 The administrator account is initialized/updated from these environment variables at server startup. Do not commit real credentials or share the SQLite database publicly. Passwords are stored as Werkzeug password hashes, not plaintext. The admin API excludes password hashes. This is an educational local prototype; production deployment needs HTTPS, stronger secret management, CSRF protection, rate limiting, backups and a formal privacy notice. Collect only user information you actually need.
+
+
+## Single-site authentication-first workflow (updated)
+The first page at `http://127.0.0.1:8000` is now an authentication gate:
+1. A new visitor sees **Register** first.
+2. After successful registration, the form switches to **Sign in**. Registration does not automatically sign the user in.
+3. Returning users select **Sign in** and enter their existing email/password.
+4. A signed-in user enters the analytics workspace. Dashboard and Research & Policy are sections/modules in this same site.
+5. The **Admin** tab on the landing screen lets the administrator sign in. After admin login, the same site reveals the registered-users table.
+6. Existing authenticated sessions skip the registration screen and go directly to the workspace on refresh.
+7. Sign out returns to the authentication landing screen.
+
+Start the backend from the folder that contains `server.py` and `requirements.txt` (in the extracted archive this is the inner `India_Capacity_Analytics` folder):
+
+```powershell
+py -m pip install -r requirements.txt
+py server.py
+```
+
+Keep the terminal open and visit only `http://127.0.0.1:8000`. Do not use `py -m http.server`; that static server cannot process registration, login or SQLite operations. The database is created automatically at `database/gridinsight.db`. Admin access and the user table are part of this same website; the separate HTML files are legacy/reference pages and are not needed for the main workflow.
