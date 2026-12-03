@@ -1,0 +1,48 @@
+{
+  "latest_date": "2026-10-01",
+  "latest_total_capacity_mw": 563113.33,
+  "segments": [
+    {
+      "source": "Hydro",
+      "capacity_mw": 52314.66,
+      "segment": "Renewable (large hydro)"
+    },
+    {
+      "source": "Coal/Lignite",
+      "capacity_mw": 231437.51,
+      "segment": "Fossil"
+    },
+    {
+      "source": "Gas",
+      "capacity_mw": 19144.01,
+      "segment": "Fossil"
+    },
+    {
+      "source": "Diesel",
+      "capacity_mw": 288.34,
+      "segment": "Fossil"
+    },
+    {
+      "source": "Nuclear",
+      "capacity_mw": 8780.0,
+      "segment": "Non-fossil, non-renewable"
+    },
+    {
+      "source": "RES",
+      "capacity_mw": 251148.81,
+      "segment": "Renewable (RES aggregate)"
+    }
+  ],
+  "methods": [
+    "EDA and missingness profiling",
+    "Annual time-series aggregation",
+    "OLS linear trend regression on time",
+    "Rule-based technology segmentation"
+  ],
+  "limitations": [
+    "Installed capacity is not generation or consumption.",
+    "Trend regression is descriptive and not causal.",
+    "RES is an aggregate in the source workbook; sub-technology totals should not be double-counted.",
+    "No GLM fitted because the current capacity workbook does not contain a justified response distribution/exposure structure."
+  ]
+}

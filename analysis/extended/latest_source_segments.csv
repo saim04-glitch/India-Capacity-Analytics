@@ -1,0 +1,7 @@
+source,capacity_mw,segment
+Hydro,52314.66,Renewable (large hydro)
+Coal/Lignite,231437.51,Fossil
+Gas,19144.01,Fossil
+Diesel,288.34,Fossil
+Nuclear,8780.0,"Non-fossil, non-renewable"
+RES,251148.81,Renewable (RES aggregate)

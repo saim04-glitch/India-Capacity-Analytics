@@ -1,0 +1,25 @@
+column,missing_count,missing_pct
+Date,0,0.0
+Year,0,0.0
+Month,0,0.0
+FY (Apr-Mar),0,0.0
+Hydro,0,0.0
+Coal/Lignite,0,0.0
+Gas,0,0.0
+Diesel,0,0.0
+Nuclear,0,0.0
+RES,0,0.0
+Small hydro,98,39.2
+Wind,98,39.2
+Biomass,98,39.2
+Waste,98,39.2
+Solar,98,39.2
+Sub-tech source,0,0.0
+Total capacity,0,0.0
+Fossil,0,0.0
+Non-fossil,0,0.0
+RE share,0,0.0
+Non-fossil share,0,0.0
+Solar share of RES,98,39.2
+Solar YoY growth,110,44.0
+RES check (RES - sum of parts),98,39.2

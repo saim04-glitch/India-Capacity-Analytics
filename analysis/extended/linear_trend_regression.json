@@ -1,0 +1,26 @@
+[
+  {
+    "metric": "Total installed capacity (MW)",
+    "observations": 250,
+    "slope_per_year": 20002.96991019648,
+    "intercept": 87967.17515721606,
+    "r_squared": 0.982141614747386,
+    "interpretation": "Descriptive linear time trend only; does not establish causality or forecast structural breaks."
+  },
+  {
+    "metric": "Renewable installed capacity (MW)",
+    "observations": 250,
+    "slope_per_year": 9272.211659242454,
+    "intercept": -28600.16253350401,
+    "r_squared": 0.8537615627312394,
+    "interpretation": "Descriptive linear time trend only; does not establish causality or forecast structural breaks."
+  },
+  {
+    "metric": "Renewable share of installed capacity",
+    "observations": 250,
+    "slope_per_year": 0.016627425077401118,
+    "intercept": 0.01473595597451363,
+    "r_squared": 0.9270552613628618,
+    "interpretation": "Descriptive linear time trend only; does not establish causality or forecast structural breaks."
+  }
+]
