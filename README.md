@@ -60,9 +60,7 @@ Keep the terminal running, then open `http://127.0.0.1:8000`.
 - User database: after administrator login, the `/admin` page shows registered users and supports CSV export.
 - SQLite database file: `database/gridinsight.db` (created automatically the first time the backend starts).
 
-### Local demo administrator credentials
-- Email: `admin@gridinsight.local`
-- Password: `GridAdmin@2026`
+
 
 Change these before sharing/deploying the project. In PowerShell, set custom values before starting the server:
 
