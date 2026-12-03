@@ -1,0 +1,29 @@
+{
+  "monthly_records": 250,
+  "annual_fy_records": 21,
+  "historical_snapshot_records": 14,
+  "period_start": "2006-01-01",
+  "period_end": "2026-10-01",
+  "latest_total_capacity_mw": 563113.33,
+  "latest_renewable_share": 0.446000470278336,
+  "latest_non_fossil_share": 0.554494900697875,
+  "total_capacity_change_pct_first_to_last": 354.48720633868334,
+  "missing_by_column": {
+    "Small hydro": 98,
+    "Wind": 98,
+    "Biomass": 98,
+    "Waste": 98,
+    "Solar": 98,
+    "Solar share of RES": 98,
+    "Solar YoY growth": 110,
+    "RES check (RES - sum of parts)": 98
+  },
+  "latest_major_source_values_mw": {
+    "RES": 251148.81,
+    "Coal/Lignite": 231437.51,
+    "Hydro": 52314.66,
+    "Gas": 19144.01,
+    "Nuclear": 8780.0,
+    "Diesel": 288.34
+  }
+}
